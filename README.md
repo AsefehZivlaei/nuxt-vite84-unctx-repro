@@ -5,7 +5,7 @@ npm install
 npm run build
 ```
 
-The server build fails with `EXTERNAL_MODULES_CANNOT_BE_TRANSFORMED_TO_MODULES` on `unctx`.
+The server build fails with `INVALID_EXTERNAL_ID` on `unctx`.
 
 It builds if you:
 
