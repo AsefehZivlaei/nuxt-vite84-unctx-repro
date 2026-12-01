@@ -1,0 +1,12 @@
+{
+  "name": "nuxt-vite84-unctx-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build"
+  },
+  "dependencies": {
+    "nuxt": "4.6.4",
+    "vue": "^3.5.0"
+  }
+}
